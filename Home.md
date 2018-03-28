@@ -17,9 +17,9 @@ En base a la descripción del problema, requeriremos de dos registros como entra
 **Repertorio de instrucciones**
 Para la operatividad requerida, será necesaria la suma, la resta, la comparación, la lectura y la escritura de registros.
 
-**STORE** REG NUM	Almacena en el registro %1 el número %2
-**LOAD** REG	Carga el valor del registro %1 en la pila
-**NEG** REG	Carga el valor en negativo del registro %1 en la pila
-**CMP**	Compara los dos últimos elementos de la pila y salta a JUMP 	si el segundo obtenido de la misma no es mayor
-**SUM	**Suma los dos últimos elementos de la pila en el registro %1
-**JUMP**	Recibe el salto de CMP para realizarlo si se cumple
+* **STORE** REG NUM	Almacena en el registro %1 el número %2
+* **LOAD** REG	Carga el valor del registro %1 en la pila
+* **NEG** REG	Carga el valor en negativo del registro %1 en la pila
+* **CMP**	Compara los dos últimos elementos de la pila y salta a JUMP 	si el segundo obtenido de la misma no es mayor
+* **SUM	**Suma los dos últimos elementos de la pila en el registro %1
+* **JUMP**	Recibe el salto de CMP para realizarlo si se cumple
