@@ -1,10 +1,6 @@
+**MICROCHAMP**
 
 
-
-
-**PRIMERA TAREA:**
-
-**RISC**
 
 **Descripción del problema**
 Tenemos que abordar la automatización de un cuarto de crecimiento de champiñones.
@@ -13,7 +9,7 @@ En base a esos dos parámetros, se establecerá mediante software la gestión de
 Adicionalmente, el cliente nos pide poder activar un hilo musical para un mejor desarrollo de la producción que se active cada cierto tiempo durante cierto tiempo.
 
 **Programa: Diagrama de flujo**
-![](https://scontent-mia3-2.xx.fbcdn.net/v/t1.0-9/30728550_952479221586166_5820794306675343360_n.jpg)
+![](https://scontent-mia3-2.xx.fbcdn.net/v/t1.0-9/30728550_952479221586166_5820794306675343360_n.jpg?_nc_cat=0&oh=bc9b242beaf276368195cb4367fcb1a4&oe=5B62D263)
 
 
 **Requisitos de Microprocesador**
