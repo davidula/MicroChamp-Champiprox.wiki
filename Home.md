@@ -13,11 +13,12 @@ En base a esos dos parámetros, se establecerá mediante software la gestión de
 Adicionalmente, el cliente nos pide poder activar un hilo musical para un mejor desarrollo de la producción que se active cada cierto tiempo durante cierto tiempo.
 
 **Programa: Diagrama de flujo**
-![](https://www.facebook.com/photo.php?fbid=952479214919500&set=a.122057467961683.25922.100004722908116&type=3)
+![](https://scontent-mia3-2.xx.fbcdn.net/v/t1.0-9/30728550_952479221586166_5820794306675343360_n.jpg)
 
 
-**Requisitos**
-En base a la descripción del problema, requeriremos de dos registros como entrada externa, dos registros binarios de salida, y dos registros programables para la comparación con los valores requeridos. Así mismo, para dicha comparación se requerirán dos registros más con la finalidad de almacenar cálculos, y una pila.
+**Requisitos de Microprocesador**
+En base a la descripción del problema, requeriremos de dos registros como entrada externa (T_in para Temperatura y H_in para Humedad), tres registros binarios de salidas (Act_T, Act_H, Act_P), dos registros programables para la comparación con los valores requeridos (T_max y H_min) y otros dos para la programación del activador por tiempo (P_on y P_off).
+El equipo acuerda estudiar la posibilidad de la amplicación del hardware en función del coste para que el micro pueda ser empleado en proyectos algo más complejos sin coste adicional (una vez determinados los componentes a utilizar, aprovechar su capacidad al máximo en el diseño, por ejemplo, añadiendo registros adicionales en función de la memoria o salidas y entradas adicionales, aunque en este caso queden sin utilizar.
 
 **Repertorio de instrucciones**
 Para la operatividad requerida, será necesaria la suma, la resta, la comparación, la lectura y la escritura de registros.
