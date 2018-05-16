@@ -19,7 +19,6 @@ El equipo acuerda estudiar la posibilidad de la amplicación del hardware en fun
 Para la operatividad requerida, será necesaria la suma, la resta, la comparación, la lectura y la escritura de registros.
 
 * **STORE** REG NUM	Almacena en el registro %1 el número %2
-* **NEG** REG	Carga el valor en negativo del registro %1 en la pila
 * **CMP**	Compara los dos últimos elementos de la pila y salta a JUMP 	si el segundo obtenido de la misma no es mayor
 * **SUM** REG	Suma los dos últimos elementos de la pila en el registro %1
 * **JUMP**	Recibe el salto de CMP para realizarlo si se cumple
@@ -28,10 +27,21 @@ Para la operatividad requerida, será necesaria la suma, la resta, la comparaci�
 Este es el programa en ensamblador:
 
 //Inicializa
-STORE Act_H 0
-STORE Act_T 0
-STORE Act_P 0
-STORE Reloj 0
+        Act_H 0
+STORE / Registro / Destino1
+        Act_T 0
+STORE / Registro / Destino2
+        T_in
+STORE / Registro / Destino3
+         H_in
+STORE / Registro / Destino4
+         T_max
+STORE / Registro / Destino5
+         H_min
+STORE / Registro / Destino6
+
+STORE Act_P 0 //Esto no lo entiendo mucho..
+STORE Reloj 0 //
 
 //Hora
 SUM Reloj Clock Reloj
@@ -48,20 +58,29 @@ STORE Act_P 0
 STORE Reloj 0
 
 //Temperatura
-CMP T_in T_max
-JNZ 2
-STORE Act_T 1
-JMP 2
-STORE Act_T 0
+               T_in
+LOAD / Reg1 / Destino3
+                T_max
+LOAD / Reg2 / Destino5
+      T_in   T_max
+CMP / Reg1 / Reg2 / Destino7 ---> Se almacena cero si T_max en el Reg2 es mayor, y 1 lo contrario.
+                             ---> Mientras sea cero (No se muy bien como colocar esta condicion)
+                       Act_T
+    LOAD / Registro / Destino2
+          T_in    Tem
+    SUM / Reg1 / Registro / Destino3
+//Si es 1 no se activa Act_T
 
 //Humedad
-CMP H_min H_in
-JNZ 3
-STORE Act_H 1
-JMP 2 // -> Asegurar que esto vuelve al inicio del progama porque esa linea no existe INVESTIGAR
-STORE Act_H 0
+               H_in
+LOAD / Reg3 / Destino4
+               H_min
+LOAD / Reg4 / Destino6
+      H_in   H_min
+CMP / Reg3 / Reg4 / Destino8 ---> Se almacena cero si T_max en el Reg2 es mayor, y 1 lo contrario.
+                       Act_H
+    LOAD / Registro / Destino1
+          T_in    Tem
+    SUM / Reg3 / Registro / Destino4
 
-
-
-
-
+//Si es 1 no se activa Act_T
