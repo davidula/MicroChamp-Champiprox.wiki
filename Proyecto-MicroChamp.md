@@ -18,10 +18,15 @@ El equipo acuerda estudiar la posibilidad de la amplicación del hardware en fun
 **Repertorio de instrucciones**
 Para la operatividad requerida, será necesaria la suma, la resta, la comparación, la lectura y la escritura de registros.
 
-* **STORE** REG NUM	Almacena en el registro %1 el número %2
-* **CMP**	Compara los dos últimos elementos de la pila y salta a JUMP 	si el segundo obtenido de la misma no es mayor
-* **SUM** REG	Suma los dos últimos elementos de la pila en el registro %1
-* **JUMP**	Recibe el salto de CMP para realizarlo si se cumple
+* **STORE**  Pose un registro fuente y uno para el destino
+* **LOAD**   Carga el elemento almacenado
+
+* **CMP**	Compara los elementos de los dos registros que posee y almacena:
+-0 en el destino, si el segundo registro es mayor que el primero
+-1 si el primer registro es mayor que el segundo
+
+* **SUM**   Suma los elementos de los registro, y los guarda en el destino
+* **JUMP**	Recibe el salto de CMP para realizarlo si se cumple////////////
 
 **Programa**
 Este es el programa en ensamblador:
